@@ -1,10 +1,8 @@
-<img width="985" height="480" alt="dark_mode" src="https://github.com/user-attachments/assets/4361a3d8-692a-4f07-827f-db3397af21f5" />
 ## 🪷 *"find what you love and let it kill you"*
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kartikeywastaken/kartikeywastaken/main/dark_mode.svg">
-    <img alt="Kartikey's GitHub profile card" src="https://raw.githubusercontent.com/kartikeywastaken/kartikeywastaken/main/light_mode.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/kartikeywastaken/kartikeywastaken/main/dark_mode.svg](https://github.com/user-attachments/assets/4361a3d8-692a-4f07-827f-db3397af21f5)">
   </picture>
 </div>
 
