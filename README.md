@@ -1,3 +1,4 @@
+<img width="985" height="480" alt="dark_mode" src="https://github.com/user-attachments/assets/4361a3d8-692a-4f07-827f-db3397af21f5" />
 ## 🪷 *"find what you love and let it kill you"*
 
 <div align="center">
