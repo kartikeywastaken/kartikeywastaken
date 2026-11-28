@@ -2,7 +2,8 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/kartikeywastaken/kartikeywastaken/main/dark_mode.svg](https://github.com/user-attachments/assets/4361a3d8-692a-4f07-827f-db3397af21f5)">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kartikeywastaken/kartikeywastaken/main/dark_mode.svg">
+    <img alt="Kartikey's GitHub profile card" src="https://raw.githubusercontent.com/kartikeywastaken/kartikeywastaken/main/light_mode.svg">
   </picture>
 </div>
 
@@ -24,14 +25,15 @@
 
 </div>
 
+---
 
-
-###  What I'm into
+### 🔍 What I'm into
 
 * **Operating systems** — kernels, drivers, memory management
 * **Reverse engineering** — x86, ARM32/64, assembly, Android binaries
 * **Security** — Linux internals, rootkits, Android internals, OSINT, CTFs
 
+---
 
 <div align="center">
 
