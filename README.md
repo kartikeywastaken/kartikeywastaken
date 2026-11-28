@@ -1,99 +1,58 @@
-<h1 align="center">Hi, I'm Kartikey 🪷</h1>
-<h3 align="center">Systems Programmer • OSDev Enthusiast</h3>
+## 🪷 *"find what you love and let it kill you"*
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,bash,linux,git,docker,cmake&theme=dark" />
-</p>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kartikeywastaken/kartikeywastaken/main/dark_mode.svg">
+    <img alt="Kartikey's GitHub profile card" src="https://raw.githubusercontent.com/kartikeywastaken/kartikeywastaken/main/light_mode.svg">
+  </picture>
+</div>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=700&color=00E5FF&center=true&vCenter=true&width=500&lines=Trying+to+build+cool+things.;I+Sleep.;Coding+new+Brainrot." />
-</p>
+> <i>bringing stupid ideas to life</i>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/OSDev-00E5FF?style=flat-square&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Reverse_Engineering-8B5CF6?style=flat-square&logo=hackaday&logoColor=white" />
-  <img src="https://img.shields.io/badge/Security-FF3D81?style=flat-square&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-22C55E?style=flat-square&logo=c&logoColor=black" />
-</p>
+---
 
+### 🛠️ Languages & Tools
 
+<div align="center">
 
-##  `$ whoami`
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,bash" height="40" alt="languages" />
+  <br/><br/>
 
-**Professional Bug Developer.**
-Writing Code which makes no sense 
+  <img src="https://skillicons.dev/icons?i=linux,docker,cmake,git" height="40" alt="systems" />
+  <br/><br/>
 
+  <img src="https://skillicons.dev/icons?i=postgres,flutter,aws" height="40" alt="other" />
 
+</div>
 
-##  `$ pwd`
+---
 
-```bash
-~/projects
-```
+### 🔍 What I'm into
 
-### 🚀 Deliverables
+* **Operating systems** — kernels, drivers, memory management
+* **Reverse engineering** — x86, ARM32/64, assembly, Android binaries
+* **Security** — Linux internals, rootkits, Android internals, OSINT, CTFs
 
-| Project                                                    | Description                                                  | Area                                            |
-| :--------------------------------------------------------- | :----------------------------------------------------------- | :---------------------------------------------- |
-| **[Deus](https://github.com/kartikeywastaken/Deus)**       | All In One OSINT Toolkit                                     | `Open Source Intelligence` `Sherlock` `Maigret` |
-| **[Noir](https://github.com/kartikeywastaken/noir)**       | AI-assisted APK repackaging                                  | `Python` `SMALI` `ApkTool`                      |
-| **[Hemlock](https://github.com/kartikeywastaken/Hemlock)** | Adversarial image defense and provenance system written in C | `Security` `C` `Image Analysis`                 |
+---
 
+<div align="center">
 
+  <a href="https://github.com/kartikeywastaken" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=24292e&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="github" />
+  </a>
+  <!-- Uncomment and fill in the ones you use:
+  <a href="https://www.linkedin.com/in/YOUR_HANDLE/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=24292e&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="linkedin" />
+  </a>
+  <a href="https://x.com/YOUR_HANDLE" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=X&logo=x&label=&color=24292e&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="x" />
+  </a>
+  <a href="https://tryhackme.com/p/YOUR_HANDLE" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=TryHackMe&logo=tryhackme&label=&color=24292e&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="tryhackme" />
+  </a>
+  <a href="mailto:YOU@example.com" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Email&logo=gmail&label=&color=24292e&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="email" />
+  </a>
+  -->
 
-##  `$ tree ~/interests`
-
-```text
-interests
-├── operating-systems
-│   ├── kernelsPreview
-│   ├── drivers
-│   └── memory-management
-│
-├── reverse-engineering
-│   ├── Assembly
-│   └── ARM32/64 , x86
-│
-└── security
-    ├── linux-internals
-    ├── rootkits
-    └── android-internals
-```
-
-<p>
-  <img src="https://img.shields.io/badge/Kernels-E95420?style=flat-square" />
-  <img src="https://img.shields.io/badge/ARM64-0091BD?style=flat-square&logo=arm&logoColor=white" />
-  <img src="https://img.shields.io/badge/x86-0071C5?style=flat-square&logo=intel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Rootkits-FF003C?style=flat-square" />
-  <img src="https://img.shields.io/badge/Android_Internals-3DDC84?style=flat-square&logo=android&logoColor=white" />
-</p>
-
-
-
-##  `$ ps aux | grep currently`
-
-```text
-kartikey    learning OS internals
-kartikey    exploring security
-kartikey    pwningPreview
-kartikey    ragebaiting
-```
-
-
-
-##  `$ git status`
-
-```diff
-+ larping
-+ niche larping
-```
-
-
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kartikeywastaken&style=for-the-badge&color=7F5AF0&label=PROFILE+VIEWS" />
-</p>
-
-<p align="center">
-  <i>Find what you love and let it kill you.</i>
-</p>
+</div>
